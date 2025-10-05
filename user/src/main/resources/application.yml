@@ -1,0 +1,7 @@
+spring:
+  config:
+    import: "optional:configserver:http://localhost:9090"
+  profiles:
+    active: dev
+  application:
+    name: user-service
